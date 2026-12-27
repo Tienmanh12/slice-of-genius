@@ -1,0 +1,36 @@
+============================================================
+1. ĐĂNG YOUTUBE (FILE: tap427-video-ngang-16x9.mp4)
+   - Ảnh bìa: tap427-thumbnail-16x9.jpg | Chữ trên bìa: CLOCKS IN SPACE
+   - Phụ đề: tap427-phu-de.srt
+   - Đối tượng: Không, nội dung này không dành cho trẻ em
+   - Danh mục: Giáo dục (Education)
+============================================================
+
+[TITLE / TIÊU ĐỀ]:
+How GPS Knows Where You Are
+
+[DESCRIPTION / MÔ TẢ]:
+How does your phone know where you are? It listens to clocks in space. And it never sends anything back. They don't even know that you're there.
+
+1. Time. Every satellite tells you the time. All day long. That's really all it does.
+2. Delay. But the signal takes a moment, to get down here. So there's a tiny delay. And it tells your phone, how far away the satellite is.
+3. Cross. One is not enough. But if you have four of them, there's only one place, where all of it fits. That's where they cross.
+
+Sources:
+https://en.wikipedia.org/wiki/Global_Positioning_System
+https://gps.gov/systems/gps/
+
+#Vehicles #Aviation #Ships #HowItWorks #Animation
+
+[TAGS / THẺ TỪ KHÓA]:
+how gps knows where you are, how it works, cutaway animation, explained, vehicles, aviation, ships
+
+============================================================
+2. ĐĂNG SHORTS / TIKTOK / REELS (FILE: tap427-reels-shorts-9x16.mp4)
+============================================================
+
+[TITLE SHORTS]:
+How GPS Knows Where You Are #shorts
+
+[CAPTION TIKTOK / REELS]:
+How does your phone know where you are? It listens to clocks in space. And it never sends anything back. They don't even know that you're there. #Vehicles #Aviation #Ships #howitworks
